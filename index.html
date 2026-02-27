@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar">
+    <div class="nav-inner">
+
+      <!-- Logo  -->
+      <div class="nav-logo">
+        <div class="logo-photo-wrap">
+          <img src="fotonbl.jpg" alt="Profile" class="logo-photo" id="logoPhoto"
+            onerror="this.style.display='none'; document.getElementById('logoFallback').style.display='grid';" />
+          <div class="logo-fallback" id="logoFallback">N</div>
+        </div>
+        <span class="logo-name-text" id="logoNameText">Portfolio</span>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home"        class="nav-link active" data-s="home">Home</a></li>
+        <li><a href="#our-profile" class="nav-link"        data-s="our-profile">Our Profile</a></li>
+        <li><a href="#portfolio"   class="nav-link"        data-s="portfolio">Portfolio</a></li>
+        <li><a href="#message-us"  class="nav-link"        data-s="message-us">Message Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+
+  <!-- ===== SECTION 1 — HOME ===== -->
+  <section id="home">
+    <div class="home-container">
+
+      <div class="home-left">
+        <h1 class="home-name" id="heroName">Nabil Haidar</h1>
+        <div class="home-underline"></div>
+        <p class="home-welcome" id="welcomeMsg">Loading...</p>
+        <p class="home-bio">
+          I'm ready to bring fresh and innovative ideas to your project.
+          Let's make your vision come true together!
+        </p>
+        <div class="social-row">
+          <a href="https://github.com/n6lh4r" class="social-pill">
+            <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.1.82-.26.82-.58v-2.03c-3.34.72-4.04-1.61-4.04-1.61-.54-1.38-1.33-1.75-1.33-1.75-1.08-.74.08-.72.08-.72 1.2.08 1.83 1.23 1.83 1.23 1.06 1.82 2.79 1.3 3.47.99.1-.77.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.69.83.57C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            GitHub
+          </a>
+          <a href="https://www.linkedin.com/in/nabil-haidar-365318356/" class="social-pill">
+            <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.37V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.26 2.37 4.26 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zm1.78 13.02H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.8 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.72V1.72C24 .77 23.2 0 22.23 0z"/></svg>
+            LinkedIn
+          </a>
+        </div>
+        <div class="home-cta-row">
+          <a href="#portfolio" class="btn-accent">View Portfolio</a>
+          <a href="#message-us" class="btn-outline">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="home-right">
+        <div class="photo-blob" id="photoBlob">
+          <div class="blob-ring"></div>
+          <div class="photo-bracket tl"></div>
+          <div class="photo-bracket tr"></div>
+          <div class="photo-bracket bl"></div>
+          <div class="photo-bracket br"></div>
+          <div class="photo-frame">
+            <img src="fotonbl.jpg" alt="Profile" class="profile-photo" id="profilePhoto"
+              onerror="this.style.display='none'; document.getElementById('photoFallback').style.display='flex';" />
+            <div class="photo-fallback" id="photoFallback">
+              <svg width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="1">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
+              </svg>
+              <span>fotonbl.jpg</span>
+            </div>
+            <div class="photo-overlay"><span class="photo-overlay-text">👋 Hey!</span></div>
+          </div>
+         
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ===== SECTION 2 — OUR PROFILE  ===== -->
+  <section id="our-profile">
+    <div class="section-inner">
+      <div class="about-grid">
+
+        <!-- LEFT: skill bars (7 skills) -->
+        <div class="about-left reveal">
+          <p class="sec-eyebrow">Our Profile</p>
+          <h2 class="about-name" id="aboutName">Nabil Haidar</h2>
+          <div class="about-role"> Mahasiswa Teknik Informatika</div>
+          <p class="about-bio-text">
+           Mahasiswa Teknik Informatika yang berdedikasi dalam mempelajari pengembangan solusi digital yang efisien dan solutif. 
+           Saya percaya bahwa membangun perangkat lunak bukan sekadar menulis kode, 
+           melainkan seni memecahkan masalah dengan logika yang bersih dan struktur yang bermakna bagi pengguna.
+          </p>
+
+          <div class="skill-bars" id="skillBars">
+            <div class="sb-item">
+              <div class="sb-head"><span class="sb-label">HTML &amp; CSS</span><span class="sb-pct">90%</span></div>
+              <div class="sb-track"><div class="sb-fill" data-w="90"></div></div>
+            </div>
+            <div class="sb-item">
+              <div class="sb-head"><span class="sb-label">Python</span><span class="sb-pct">70%</span></div>
+              <div class="sb-track"><div class="sb-fill" data-w="70"></div></div>
+            </div>
+            <div class="sb-item">
+              <div class="sb-head"><span class="sb-label">JavaScript</span><span class="sb-pct">60%</span></div>
+              <div class="sb-track"><div class="sb-fill" data-w="60"></div></div>
+            </div>
+            <div class="sb-item">
+              <div class="sb-head"><span class="sb-label">PHP</span><span class="sb-pct">65%</span></div>
+              <div class="sb-track"><div class="sb-fill" data-w="65"></div></div>
+            </div>
+            <div class="sb-item">
+              <div class="sb-head"><span class="sb-label">UI/UX</span><span class="sb-pct">85%</span></div>
+              <div class="sb-track"><div class="sb-fill" data-w="85"></div></div>
+            </div>
+            <div class="sb-item">
+              <div class="sb-head"><span class="sb-label">Tailwind CSS</span><span class="sb-pct">75%</span></div>
+              <div class="sb-track"><div class="sb-fill" data-w="75"></div></div>
+            </div>
+            <div class="sb-item">
+              <div class="sb-head"><span class="sb-label">SQL</span><span class="sb-pct">72%</span></div>
+              <div class="sb-track"><div class="sb-fill" data-w="72"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT: Visi + Misi + tags -->
+        <div class="about-right reveal">
+          <div class="vm-card">
+            <div class="vm-icon">🎯</div>
+            <h4>Visi</h4>
+            <p>Menjadi software engineer yang berdampak — membangun teknologi yang memudahkan hidup banyak orang di Indonesia dan dunia.</p>
+          </div>
+          <div class="vm-card">
+            <div class="vm-icon">🚀</div>
+            <h4>Misi</h4>
+            <p>Terus belajar, berkolaborasi, dan menciptakan solusi digital yang elegant dan efisien untuk setiap tantangan yang ada.</p>
+          </div>
+          <div class="skill-tags">
+            <span class="stag">HTML5</span>
+            <span class="stag">CSS3</span>
+            <span class="stag">JavaScript</span>
+            <span class="stag">Python</span>
+            <span class="stag">PHP</span>
+            <span class="stag">Tailwind</span>
+            <span class="stag">SQL</span>
+            <span class="stag">UI/UX</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== SECTION 3 — PORTFOLIO (UI/UX + Web Design) ===== -->
+  <section id="portfolio">
+    <div class="section-inner">
+
+      <div class="services-block reveal">
+        <p class="sec-eyebrow" style="text-align:center">What I Do</p>
+        <h2 class="sec-center-title">Services</h2>
+        <p class="sec-center-sub">I opened several services that I handle</p>
+        <div class="services-row">
+          <div class="svc-item">
+            <div class="svc-icon">🎨</div>
+            <span>UI/UX Design</span>
+          </div>
+          <div class="svc-item">
+            <div class="svc-icon">🌐</div>
+            <span>Web Design</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="projects-block reveal">
+        <h2 class="sec-center-title">My Projects</h2>
+        <div class="port-filter">
+          <button class="pf active" onclick="filterPort('all',this)">All</button>
+          <button class="pf" onclick="filterPort('ui',this)">UI/UX</button>
+          <button class="pf" onclick="filterPort('web',this)">Web Design</button>
+        </div>
+        <div class="port-grid" id="portGrid"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <button class="lb-close" onclick="closeLightbox()">✕</button>
+    <button class="lb-prev" onclick="event.stopPropagation();lbNav(-1)">‹</button>
+    <button class="lb-next" onclick="event.stopPropagation();lbNav(1)">›</button>
+    <div class="lb-content" onclick="event.stopPropagation()">
+      <img class="lb-img" id="lbImg" src="" alt="" />
+      <div class="lb-info">
+        <span class="lb-tag" id="lbTag"></span>
+        <h3 class="lb-title" id="lbTitle"></h3>
+        <p class="lb-desc" id="lbDesc"></p>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ===== SECTION 4 — MESSAGE US ===== -->
+  <section id="message-us">
+    <div class="section-inner">
+      <p class="sec-eyebrow" style="text-align:center">Get In Touch</p>
+      <h2 class="sec-center-title">Message Us</h2>
+      <p class="sec-center-sub">Punya project seru? Saya siap kolaborasi!</p>
+
+      <div class="msg-grid">
+        <div class="msg-form-wrap reveal">
+          <form id="contactForm" novalidate autocomplete="off">
+            <div class="fg">
+              <label for="fname">Name</label>
+              <input type="text" id="fname" placeholder="Nama lo" />
+              <span class="err" id="fnameErr">Nama tidak boleh kosong.</span>
+            </div>
+            <div class="fg">
+              <label for="ftgl">Tanggal Lahir</label>
+              <input type="date" id="ftgl" />
+              <span class="err" id="ftglErr">Tanggal lahir harus diisi.</span>
+            </div>
+            <div class="fg">
+              <label>Jenis Kelamin</label>
+              <div class="radio-row">
+                <label class="radio-opt"><input type="radio" name="gender" value="Laki-Laki" /> Laki Laki</label>
+                <label class="radio-opt"><input type="radio" name="gender" value="Perempuan" /> Perempuan</label>
+              </div>
+              <span class="err" id="fgenderErr">Pilih jenis kelamin.</span>
+            </div>
+            <div class="fg">
+              <label for="fpesan">Pesan</label>
+              <textarea id="fpesan" placeholder="Tulis pesan lo..."></textarea>
+              <span class="err" id="fpesanErr">Pesan tidak boleh kosong.</span>
+            </div>
+            <button type="submit" class="submit-btn">Submit</button>
+          </form>
+        </div>
+
+        <div class="msg-result-wrap reveal">
+          <div class="result-panel" id="resultPanel">
+            <div class="result-empty">
+              <div class="result-empty-icon">💬</div>
+              <p>Isi form dan tekan <strong>Submit</strong>  data kamu akan muncul di sini.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>Created By <strong id="footerName">Nabil Haidar</strong></p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
